@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+outputs/
+REPORTE_VERIFICACION_ACU_PI.xlsx
+.DS_Store
+
